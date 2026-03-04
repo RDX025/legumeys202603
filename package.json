@@ -1,0 +1,14 @@
+{
+  "name": "kindergarten-legume-app",
+  "version": "1.0.0",
+  "description": "幼儿园豆类自然研习网站",
+"scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
